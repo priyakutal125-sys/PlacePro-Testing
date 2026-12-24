@@ -1,144 +1,123 @@
-# PlacePro – College Placement Management Portal | Software Testing Project
+# PlacePro Automation – Web Application Testing Project
 
 ## 📌 Project Overview
 
-PlacePro is a College Placement Management Portal designed to simplify and manage campus placement activities. It provides separate functionalities for students and placement administrators, including student login, job searching, job applications, profile management and placement administration.
+PlacePro Automation is a web application testing project developed to automate and validate the functionality of the PlacePro web application.
 
-This project focuses on testing the functionality, usability and reliability of the web application through manual testing and automated end-to-end testing using Playwright.
+The project focuses on automating important user workflows, verifying application behavior, identifying defects and improving overall software quality using Selenium WebDriver with Java and TestNG.
 
 ## 🎯 Project Objectives
 
-- Verify the functionality of the PlacePro web application.
-- Validate student and administrator login processes.
-- Test job searching, filtering and application workflows.
-- Verify role-based navigation and access restrictions.
-- Identify functional defects and unexpected application behavior.
-- Automate important test scenarios using Playwright.
-- Improve application quality through testing and regression testing.
+- Automate functional test scenarios of the PlacePro application.
+- Validate login and user authentication functionality.
+- Verify different application features and user interactions.
+- Test dropdown menus, forms and UI elements.
+- Identify unexpected application behavior and defects.
+- Improve testing efficiency through automation.
+- Ensure application reliability and functionality.
 
 ## 🛠️ Technologies & Tools Used
 
-- **Frontend:** React.js, JavaScript, HTML, CSS
-- **Build Tool:** Vite
-- **Automation Tool:** Playwright
-- **Testing Framework:** Playwright Test
-- **Browser:** Google Chrome (Chromium)
-- **Package Manager:** npm
+- **Programming Language:** Java
+- **Automation Tool:** Selenium WebDriver
+- **Testing Framework:** TestNG
+- **Build Tool:** Maven
+- **Browser:** Google Chrome
+- **Browser Driver:** ChromeDriver
+- **IDE:** Eclipse / IntelliJ IDEA
 - **Version Control:** Git and GitHub
 
-## 🧪 Testing Activities Performed
+## 🧪 Testing Activities
 
-### Manual Testing
 - Functional Testing
+- UI Testing
 - Smoke Testing
 - Regression Testing
-- UI Testing
-- Form Validation Testing
 - Positive and Negative Testing
-- Role-Based Access Testing
+- Form Validation Testing
+- Dropdown Validation
+- Automated Test Execution
 
-### Automation Testing
-- Automated login validation
-- Student dashboard verification
-- Job searching and job details validation
-- Job application workflow testing
-- Admin job creation testing
-- Application status update testing
-- Access restriction and logout verification
-
-## 📋 Automated Test Scenarios
+## 📋 Key Test Scenarios
 
 | Test Scenario | Expected Result |
 |---|---|
-| Landing Page | Application opens successfully |
-| Login Validation | Required field errors are displayed |
-| Student Login | Student dashboard opens |
-| Job Search | Relevant job results are displayed |
-| Job Application | Application is submitted successfully |
-| Admin Access | Admin can manage job information |
-| Application Status | Status updates successfully |
-| Role Protection | Unauthorized access is restricted |
-| Logout | User is redirected to login |
+| Application Launch | Application opens successfully |
+| Login Functionality | User can log in with valid credentials |
+| Invalid Login | Appropriate error message is displayed |
+| Dropdown Validation | Dropdown options are displayed correctly |
+| Form Validation | Required field validations work correctly |
+| UI Elements | Web elements are displayed and accessible |
+| Browser Testing | Application works in the supported browser |
 
 ## 📂 Project Structure
 
 ```text
-PlacePro-Testing/
+PlacePro-Automation/
 │
-├── public/
 ├── src/
-│   ├── App.jsx
-│   ├── main.jsx
-│   ├── store.js
-│   └── styles.css
+│   └── test/
+│       └── java/
+│           └── placeprotests/
 │
-├── tests/
-│   └── placepro.spec.js
-│
-├── index.html
-├── package.json
-├── playwright.config.js
-├── vite.config.js
+├── pom.xml
+├── testng.xml
+├── .classpath
+├── .project
 └── README.md
 ```
 
-## ⚙️ Installation and Execution
+## ⚙️ How to Run the Project
 
-**Step 1: Clone the repository**
+**Step 1:** Clone the repository.
 
 ```bash
 git clone https://github.com/priyakutal125-sys/PlacePro-Testing.git
 ```
 
-**Step 2: Navigate to the project folder**
+**Step 2:** Navigate to the project directory.
 
 ```bash
 cd PlacePro-Testing
 ```
 
-**Step 3: Install dependencies**
+**Step 3:** Import the project into Eclipse as an existing Maven project.
 
-```bash
-npm install
-```
+**Step 4:** Configure Java JDK and ChromeDriver.
 
-**Step 4: Install Playwright browser**
+**Step 5:** Update Maven dependencies if required.
 
-```bash
-npx playwright install chromium
-```
+**Step 6:** Execute the TestNG test suite from your IDE.
 
-**Step 5: Run the application**
+## 📈 Learning Outcomes
 
-```bash
-npm run dev
-```
+- Gained practical experience in automation testing.
+- Developed automated test scripts using Java and Selenium.
+- Learned to use TestNG for test execution.
+- Understood Maven project management.
+- Improved knowledge of software testing methodologies.
+- Practiced identifying and debugging application issues.
 
-**Step 6: Execute automated test cases**
-
-```bash
-npm run test:e2e
-```
-
-**Step 7: Run tests with browser visible**
-
-```bash
-npm run test:e2e:headed
-```
-
-## 📊 Key Learning Outcomes
-
-- Gained practical knowledge of software testing concepts.
-- Developed automated end-to-end test scripts using Playwright.
-- Learned to validate application functionality and user workflows.
-- Improved understanding of test case design and execution.
-- Practiced identifying and analyzing application defects.
-- Gained experience with Git, GitHub and project documentation.
-
-## 👩‍💻 Developed By
+## 👩‍💻 Author
 
 **Priya Kutal**
 
 Computer Engineering Student
 
-GitHub
+GitHub: [priyakutal125-sys](https://github.com/priyakutal125-sys)
+
+## 📌 Project Details
+
+**Project Name:** PlacePro Automation
+
+**Project Category:** Software Testing & Quality Assurance
+
+**Testing Type:** Manual and Automation Testing
+
+**Automation Framework:** Selenium WebDriver with TestNG
+
+**Build Tool:** Maven
+
+---
+
+⭐ Thank you for visiting PlacePro Automation!
